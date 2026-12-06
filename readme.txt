@@ -2,13 +2,13 @@
 Contributors: codrva
 Tags: product photography, product images, woocommerce, ai, listings
 Requires at least: 5.6
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-AI product photography, A+ infographics, and SEO listing copy for WooCommerce. Turn plain photos into studio-quality images in one click.
+Studio-quality AI product photos, A+ infographics and SEO listing copy for WooCommerce and WordPress, made from the photos you already have.
 
 == Description ==
 
@@ -75,10 +75,16 @@ Use "Disconnect this site" on the plugin page, then revoke the Application Passw
 
 == Changelog ==
 
+= 0.2.0 =
+* Embedded optimize: generate a studio product image or SEO listing copy directly from the WooCommerce product screen, and set the result as the product image in one click. Advanced work (A+ infographics, video) still opens in Studio. Generation uses your account plan and credits.
+
 = 0.1.0 =
 * Initial release: one-click connect (WooCommerce Auth Endpoint or WordPress Application Passwords), "Generate in ListingRVA" on products and posts, and push generated images back to the store or Media Library.
 
 == Upgrade Notice ==
+
+= 0.2.0 =
+Optimize a product's image and listing without leaving WooCommerce.
 
 = 0.1.0 =
 First release.

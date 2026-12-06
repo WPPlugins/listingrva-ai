@@ -8,4 +8,6 @@
 // Only ever run in WordPress's uninstall context.
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
-delete_option( 'listingrva_connected' );
+delete_option( 'listingrva_connected' ); // legacy flag (pre-0.2.0)
+delete_option( 'listingrva_token' );
+delete_option( 'listingrva_claim' );
